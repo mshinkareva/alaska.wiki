@@ -129,4 +129,4 @@ curl -X "POST" "http://0.0.0.0:8091/bear" \
   "bear_age": 17.5
 }'
 ```
-**Result: bear is created **
+**Result: bear is created**
