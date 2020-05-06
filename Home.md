@@ -288,4 +288,4 @@ Bear with id is not exist
 ```
 curl -X "DELETE" "http://0.0.0.0:8091/bear/1"
 ```
-**Result: nothing happens **
+**Result: nothing happens**
