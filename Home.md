@@ -4,7 +4,7 @@ Check list
 ```
 curl "http://0.0.0.0:8091/info"
 ```
-**Result:** info about app should be in response
+**Result: info about app should be in response**
 
 ### 2. POST /bear - create with full  data 
 ```
@@ -105,7 +105,7 @@ curl -X "POST" "http://0.0.0.0:8091/bear" \
   "bear_age": 17.5
 }'
 ```
-**Result: bear is created **
+**Result: bear is created**
 
 ### 11. POST /bear - create with full data and type BROWN 
 ```
@@ -117,7 +117,7 @@ curl -X "POST" "http://0.0.0.0:8091/bear" \
   "bear_age": 17.5
 }'
 ```
-**Result: bear is created **
+**Result: bear is created**
 
 ### 12. POST /bear - create with full data and type GUMMY 
 ```
