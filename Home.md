@@ -189,7 +189,8 @@ curl -X "PUT" "http://0.0.0.0:8091/bear/1" \
   "bear_type": "",
   "bear_name": "Mike",
   "bear_age": 7
-}'```
+}'
+```
 **Result: Bear is not updated**
 
 ### 20. PUT /bear/:id - update specific bear with incorrect bear_type  
@@ -201,7 +202,8 @@ curl -X "PUT" "http://0.0.0.0:8091/bear/1" \
   "bear_type": "test",
   "bear_name": "Mike",
   "bear_age": 7
-}'```
+}'
+```
 **Result: Bear is not updated**
 
 ### 21. PUT /bear/:id - update specific bear with empty bear_name  
@@ -225,7 +227,8 @@ curl -X "PUT" "http://0.0.0.0:8091/bear/1" \
   "bear_type": "BLACK",
   "bear_name": "Mike",
   "bear_age": null
-}'```
+}'
+```
 **Result: Bear is not updated**
 
 23. PUT /bear/:id - update specific bear with null bear_age  
@@ -250,7 +253,8 @@ curl -X "PUT" "http://0.0.0.0:8091/bear/1" \
   "bear_type": "BLACK",
   "bear_name": "Mike",
   "bear_age": true
-}'```
+}'
+```
 **Result: Bear is not updated**
 
 25. Delete /bear - delete all bears (bears are exist)
